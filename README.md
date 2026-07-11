@@ -1,17 +1,13 @@
-## Hi there 👋
+# Hi there 👋 I'm Siddi Kiranmayi
 
-<!--
-**siddikiranmayi-cloud/siddikiranmayi-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI & ML) Student
 
-Here are some ideas to get you started:
+🤖 Learning AI, Machine Learning, Deep Learning & Generative AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+💻 Skills: Python, C, C++, HTML, Git & GitHub
+
+🚀 Currently building AI projects and improving my skills every day.
+
+## 🗺️ My AI Learning Roadmap
+
 [![roadmap.sh](https://roadmap.sh/card/tall/6a4dc916143790b66e09d02f?variant=dark)](https://roadmap.sh)
--->
